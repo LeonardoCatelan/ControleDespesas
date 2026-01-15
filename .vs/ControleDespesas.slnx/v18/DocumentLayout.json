@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\infra\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:infra\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\infra\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:infra\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\controledespesas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:controledespesas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\domain\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:domain\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:45:09.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Infra\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Infra\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Infra\\DbInitializer.cs",
+              "RelativeToolTip": "Infra\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:44:31.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Infra\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infra\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Infra\\AppDbContext.cs",
+              "RelativeToolTip": "Infra\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:40:44.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Despesa.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Domain\\Despesa.cs",
+              "RelativeDocumentMoniker": "Domain\\Despesa.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Domain\\Despesa.cs",
+              "RelativeToolTip": "Domain\\Despesa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:38:43.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ControleDespesas",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\ControleDespesas.csproj",
+              "RelativeDocumentMoniker": "ControleDespesas.csproj",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\ControleDespesas.csproj",
+              "RelativeToolTip": "ControleDespesas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-15T16:36:39.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:36:33.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:36:26.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.cs [Projeto]",
+              "RelativeToolTip": "Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:35:49.036Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
