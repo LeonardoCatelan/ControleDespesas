@@ -14,8 +14,8 @@ namespace ControleDespesas
 
             DbInitializer.EnsureCreated();
 
-            Application.Run(new Form1());
-            //Application.Run(new MainForm1()); <-pra depois
+            //Application.Run(new Form1());
+            Application.Run(new MainForm());
         }
     }
 }

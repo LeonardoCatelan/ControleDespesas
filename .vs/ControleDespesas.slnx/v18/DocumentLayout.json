@@ -3,36 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\infra\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:infra\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\infra\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:infra\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\controledespesas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:controledespesas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\novadespesaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:novadespesaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\domain\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:domain\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\novadespesaform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:novadespesaform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\novadespesaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:novadespesaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55E2E515-38EF-4321-A85B-6DF42FBB216C}|ControleDespesas.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\infra\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:infra\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\infra\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:infra\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\domain\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:domain\\despesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|c:\\users\\user\\documents\\repo\\controledespesas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EBCA4D8-13B6-5C27-172C-483B03E06EF1}|ControleDespesas.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,24 +62,66 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "NovaDespesaForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\NovaDespesaForm.Designer.cs",
+              "RelativeDocumentMoniker": "NovaDespesaForm.Designer.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\NovaDespesaForm.Designer.cs",
+              "RelativeToolTip": "NovaDespesaForm.Designer.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvzwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:22:35.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NovaDespesaForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\NovaDespesaForm.cs",
+              "RelativeDocumentMoniker": "NovaDespesaForm.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\NovaDespesaForm.cs [Projeto]",
+              "RelativeToolTip": "NovaDespesaForm.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:10:57.404Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:59:01.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwA4AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-15T16:45:09.895Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "DbInitializer.cs",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Infra\\DbInitializer.cs",
               "RelativeDocumentMoniker": "Infra\\DbInitializer.cs",
@@ -72,20 +134,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Infra\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Infra\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Infra\\AppDbContext.cs",
               "RelativeToolTip": "Infra\\AppDbContext.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAA1wB0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-15T16:40:44.889Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Despesa.cs",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Domain\\Despesa.cs",
               "RelativeDocumentMoniker": "Domain\\Despesa.cs",
@@ -98,20 +160,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ControleDespesas",
-              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\ControleDespesas.csproj",
-              "RelativeDocumentMoniker": "ControleDespesas.csproj",
-              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\ControleDespesas.csproj",
-              "RelativeToolTip": "ControleDespesas.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-15T16:36:39.072Z",
+              "DocumentIndex": 0,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:58:21.251Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\MainForm.cs [Projeto]",
+              "RelativeToolTip": "MainForm.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T16:58:18.954Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NovaDespesaForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\NovaDespesaForm.cs",
+              "RelativeDocumentMoniker": "NovaDespesaForm.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\NovaDespesaForm.cs",
+              "RelativeToolTip": "NovaDespesaForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T17:12:29.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -124,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "Form1.Designer.cs",
@@ -137,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "Form1.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\user\\Documents\\Repo\\ControleDespesas\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
